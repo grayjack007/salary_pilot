@@ -1,0 +1,6 @@
+{
+  "name": "SalaryPilot Ghana",
+  "description": "Cross-platform personal salary management, payroll calculation, and take-home forecasting application for employees in Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

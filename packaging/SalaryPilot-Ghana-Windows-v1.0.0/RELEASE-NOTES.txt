@@ -1,0 +1,13 @@
+SALARYPILOT GHANA - RELEASE NOTES (v1.0.0)
+
+Release Date: December 28, 2026
+Version: 1.0.0
+Platform: Windows x64 (Desktop)
+Framework: Tauri 2 + React + TypeScript + Tailwind CSS
+
+WHAT'S NEW IN v1.0.0:
+- Complete personal salary management and payroll calculation suite for Ghana.
+- GRA (Ghana Revenue Authority) tax bracket computation (PAYE), SSNIT tier contributions, and net take-home pay forecasting.
+- Encrypted local financial vault for secure data persistence.
+- Offline-first architecture with automatic sync and encrypted export/import backups.
+- Native Windows desktop integration with high performance and minimal memory footprint.

@@ -1,0 +1,15 @@
+<!-- Required Info.plist keys for SalaryPilot Ghana (ios/App/App/Info.plist) -->
+<dict>
+  <key>CFBundleDisplayName</key>
+  <string>SalaryPilot Ghana</string>
+  <key>CFBundleIdentifier</key>
+  <string>gh.salarypilot.app</string>
+  <key>NSFaceIDUsageDescription</key>
+  <string>SalaryPilot Ghana uses Face ID to unlock your encrypted local salary vault.</string>
+  <key>NSCameraUsageDescription</key>
+  <string>SalaryPilot Ghana uses the camera only when you choose to photograph a paper payslip for local review.</string>
+  <key>NSPhotoLibraryUsageDescription</key>
+  <string>SalaryPilot Ghana accesses selected photos only when you upload a payslip image.</string>
+  <key>ITSAppUsesNonExemptEncryption</key>
+  <false/>
+</dict>

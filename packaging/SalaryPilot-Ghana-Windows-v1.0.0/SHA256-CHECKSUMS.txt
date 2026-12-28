@@ -1,0 +1,6 @@
+# SHA-256 Checksums for SalaryPilot Ghana Windows v1.0.0 Release Files
+# Note: Checksums will be generated automatically upon successful compilation via GitHub Actions or local Windows CI.
+
+# Example format:
+# <SHA256_HASH>  SalaryPilot-Ghana_1.0.0_x64-setup.exe
+# <SHA256_HASH>  SalaryPilot-Ghana_1.0.0_x64_en-US.msi

@@ -1,0 +1,8 @@
+SALARYPILOT GHANA - SYSTEM REQUIREMENTS
+
+- Operating System: Windows 10 or Windows 11 (64-bit)
+- Processor: Intel Core i3 / AMD Ryzen 3 or higher
+- Memory: 4 GB RAM minimum
+- Storage: 250 MB free disk space
+- Runtime: Microsoft Edge WebView2 Runtime
+- Display: 1280 x 800 minimum resolution

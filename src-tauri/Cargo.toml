@@ -1,0 +1,19 @@
+[package]
+name = "salarypilot-ghana"
+version = "1.0.0"
+description = "Cross-platform Ghana salary management, payroll calculation, and forecasting application"
+authors = ["SalaryPilot Ghana"]
+edition = "2021"
+
+[lib]
+name = "salarypilot_ghana_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.0", features = [] }
+tauri-plugin-sql = { version = "2.0", features = ["sqlite"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
